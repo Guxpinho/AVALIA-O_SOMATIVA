@@ -1,0 +1,183 @@
+/* tabela.css - Versão CLARA, Limpa e Profissional */
+
+/* Variáveis de Cores (Paleta Profissional Clara) */
+:root {
+    --primary-color: #007bff; /* Azul Profissional */
+    --accent-color: #ffaa00; /* Destaque Laranja/Amarelo */
+    --background-page: #f8f9fa; /* Fundo muito claro, quase branco */
+    --background-container: #ffffff;
+    --text-dark: #343a40; /* Texto quase preto */
+    --success-color: #28a745; /* Status 'Livre' Verde */
+    --danger-color: #dc3545; /* Status 'Ocupado' Vermelho */
+    --table-header-bg: #e9ecef; /* Cabeçalho de tabela claro */
+    --border-light: #dee2e6;
+}
+
+/* Base, Fundo e Imagem de Fundo Suave */
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-page);
+    color: var(--text-dark);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    
+    
+    /* IMAGEM DE FUNDO (Se quiser manter um padrão sutil) */
+    /* background-image: url('caminho/para/sua/imagem_sutil.jpg'); */ 
+    background-size: cover;
+    background-attachment: fixed;
+    background-image: url('https://i.pinimg.com/1200x/2d/da/47/2dda47ede90a09c6280ef265dae57b4e.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-color: var(--background-page);
+    position: relative;
+   
+    /* Sobreposição CLARA para manter a legibilidade */
+    /* box-shadow: inset 0 0 0 1000px rgba(255, 255, 255, 0.8); */ 
+}
+div {
+    border: solid 1px black;
+    background-color: #e9ecef;
+    padding: 30px;
+}
+/* Container Principal do Conteúdo (para centralizar e dar foco) */
+.table-container {
+    max-width: 90%;
+    width: 1200px;
+    margin: 40px auto;
+    padding: 40px;
+    background-color: var(--background-container); /* Fundo branco e limpo */
+    color: var(--text-dark);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    text-align: center;
+    
+}
+
+/* Títulos */
+h2 {
+    color: var(--primary-color);
+    font-size: 2.5em;
+    font-weight: 700;
+    margin-bottom: 25px;
+    border-bottom: 3px solid var(--border-light);
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: var(--text-dark);
+    font-size: 1.8em;
+    margin-top: 40px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid var(--accent-color);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* Status Legenda */
+.status-legend {
+    margin-bottom: 20px;
+    font-size: 1.1em;
+    color: #555;
+}
+
+.status-legend span {
+    font-weight: bold;
+}
+
+.status-legend .livre {
+    color: var(--success-color);
+}
+
+.status-legend .ocupado {
+    color: var(--danger-color);
+}
+
+
+/* ==================================== */
+/* Estilo das Tabelas (Clean Look) */
+/* ==================================== */
+
+.data-table, .schedule-table {
+    width: 100%;
+    border-collapse: collapse; 
+    margin: 20px 0;
+    border: 1px solid var(--border-light);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+/* Cabeçalhos */
+.data-table th, .schedule-table th {
+    background-color: var(--table-header-bg);
+    color: var(--text-dark);
+    padding: 15px 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    border: 1px solid var(--border-light);
+}
+
+/* Células */
+.data-table td, .schedule-table td {
+    padding: 12px 10px;
+    border: 1px solid var(--border-light);
+    text-align: center;
+}
+
+/* Linhas da Tabela (Zebra Stripe Effect) */
+.data-table tbody tr:nth-child(odd), 
+.schedule-table tbody tr:nth-child(odd) {
+    background-color: var(--background-container);
+}
+
+.data-table tbody tr:nth-child(even),
+.schedule-table tbody tr:nth-child(even) {
+    background-color: #f9f9f9; /* Linha par levemente cinza */
+}
+
+/* Status na Tabela de Disponibilidade */
+.schedule-table td {
+    font-weight: bold;
+}
+
+/* Cor da coluna de Horário */
+.schedule-table td:first-child {
+    background-color: var(--table-header-bg) !important;
+    color: var(--text-dark);
+    font-weight: 700;
+    text-align: left;
+}
+
+.status-livre {
+    color: var(--success-color);
+}
+
+.status-ocupado {
+    color: var(--danger-color);
+}
+
+/* Botão de Voltar */
+.back-button {
+    text-decoration: none;
+    display: inline-block;
+    padding: 12px 25px;
+    background: var(--primary-color);
+    color: var(--text-light);
+    border: none;
+    border-radius: 6px;
+    margin-top: 30px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.back-button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}

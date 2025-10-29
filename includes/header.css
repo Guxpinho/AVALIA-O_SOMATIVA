@@ -1,0 +1,16 @@
+.cabecalho {
+    display: flex;
+    align-items: center; 
+    gap: 15px;
+    margin: 20px 0;
+}
+.img {
+    border-radius: 50%; 
+    width: 60px; 
+    height: 60px; 
+    object-fit: cover";
+}
+.titulo {
+    font-family: 'Arial', sans-serif;
+    animation: fadeInUp 1s ease-out;
+}

@@ -1,0 +1,131 @@
+
+
+
+:root {
+    --header-bg: #2d2d2d;
+    --main-bg-dark: #1a1a1a;
+    --text-light: #ffffff;
+    --text-dark: #9f9f9f;
+    --primary-color: #007bff;
+    --success-color: #28a745;
+    --border-color-form: #adb5bd;
+    --input-focus: #0056b3;
+}
+
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--main-bg-dark); 
+    color: var(--text-light);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.cadastro-container {
+    max-width: 750px;
+    width: 100%;
+    margin: 50px auto;
+    padding: 500px; 
+    background-color: #ffffff;
+    color: var(--text-dark);
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4); 
+    text-align: left;
+}
+
+
+.cadastro-container h2 {
+    color: var(--primary-color);
+    font-size: 2.2em; 
+    font-weight: 700;
+    margin-bottom: 35px;
+    text-align: center;
+    border-bottom: 3px solid var(--primary-color);
+    padding-bottom: 15px;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+    font-weight: 600;
+    font-size: 1.1em; 
+    color: var(--text-dark);
+}
+
+
+input[type="text"],
+input[type="number"],
+input[type="date"],
+input[type="time"],
+select {
+    width: 1000px;
+    padding: 12px 15px;
+    margin-top: 8px;
+    border: 1px solid var(--border-color-form);
+    border-radius: 6px;
+    font-size: 1.05em;
+    box-sizing: border-box; 
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: var(--input-focus);
+    box-shadow: 0 0 0 0.3rem rgba(0, 123, 255, 0.35); 
+}
+
+
+.cadastro-container hr {
+    background-color: #f0f0f0;
+    border: 0;
+    height: 1px;
+    margin: 10px 0;
+}
+
+
+button[type="submit"] {
+    padding: 15px 20px;
+    background: var(--success-color);
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 1.2em;
+    font-weight: 700;
+    margin-top: 30px; 
+    transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
+}
+
+button[type="submit"]:hover {
+    background-color: #1e7e34;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+
+.back-button {
+    text-decoration: none;
+    display: inline-block;
+    padding: 12px 25px; 
+    background: var(--header-bg);
+    color: var(--text-light);
+    border-radius: 6px;
+    margin-top: 40px;
+    font-weight: 600;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.back-button:hover {
+    background-color: #555;
+    transform: scale(1.02);
+}

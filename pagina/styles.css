@@ -1,0 +1,162 @@
+/* styles.css - Layout Superdog Style Aprimorado com Imagem */
+
+:root {
+    --header-bg: #2d2d2d;
+    --main-bg-dark: #3a3a3a;
+    --text-light: #ffffff;
+    --text-primary: #ffaa00;
+    --cta-bg: #10a37f;
+}
+
+/* Base */
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #1a1a1a;
+    color: var(--text-light);
+}
+
+/* ==================================== */
+/* 1. DEFINIÇÃO DA ANIMAÇÃO FADEINDOWN (CORREÇÃO) */
+/* ==================================== */
+@keyframes fadeInDown {
+    0% {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Remover o estilo do container antigo (se ainda estiver no CSS) */
+.container {
+    display: none; 
+}
+
+/* Estilo do Cabeçalho (Topo) */
+header, .header-placeholder { 
+    background-color: var(--header-bg);
+    color: var(--text-light);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+    position: relative;
+    z-index: 20; 
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--text-light);
+    text-transform: uppercase;
+}
+
+/* ==================================== */
+/* 2. SEÇÃO HERO BANNER (DESTAQUE) */
+/* ==================================== */
+
+.hero-banner {
+    background-image: url('https://i.pinimg.com/1200x/1b/21/b2/1b21b26921ce2d2230552f3eb61154f5.jpg'); 
+    background-size: cover; 
+    background-position: center 30%; 
+    background-color: var(--main-bg-dark); 
+    height: 75vh; 
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; 
+    padding-left: 10%;
+    position: relative;
+    box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.5); 
+    
+    /* APLICAÇÃO DA ANIMAÇÃO CORRIGIDA */
+    animation: fadeInDown 2s ease-in-out; 
+}
+
+.hero-content { /* Removi a imagem daqui, pois o IMG não faz sentido estar com o hero-content */
+    color: var(--text-light);
+    text-align: left;
+    max-width: 500px;
+    z-index: 10;
+}
+
+.hero-content h1 {
+    font-size: 4.5em; 
+    margin-bottom: 10px;
+    font-weight: 900;
+    letter-spacing: 5px;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+}
+
+.hero-content .slogan {
+    font-size: 1.6em; 
+    font-weight: 300;
+    margin-bottom: 40px; 
+}
+
+/* Botão CTA Principal */
+.hero-cta-button {
+    display: inline-block;
+    background-color: var(--cta-bg);
+    color: var(--text-light);
+    text-decoration: none;
+    padding: 18px 35px;
+    border-radius: 8px;
+    font-size: 1.2em;
+    font-weight: 700;
+    transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.hero-cta-button:hover {
+    background-color: #0d8a6e;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* ==================================== */
+/* 3. LINKS SECUNDÁRIOS (Opicional) */
+/* ==================================== */
+
+.secondary-links {
+    background-color: #1a1a1a;
+    padding: 25px 5%;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.secondary-link {
+    color: var(--text-primary);
+    text-decoration: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 1em;
+    padding: 5px 0;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.secondary-link:hover {
+    color: var(--text-light);
+    transform: translateY(-2px);
+}
+
+/* ==================================== */
+/* 4. RODAPÉ (FOOTER) - Ajuste se necessário */
+/* ==================================== */
+footer {
+    background-color: var(--header-bg);
+    color: rgba(255, 255, 255, 0.7); /* Corrigi para texto claro no rodapé escuro */
+    padding: 20px;
+    text-align: center;
+    margin-top: auto;
+    width: 100%;
+}
